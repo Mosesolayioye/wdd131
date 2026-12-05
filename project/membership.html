@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bay Area eBiking Club | Membership</title>
+    <meta name="description"
+        content="Join the Bay Area eBiking Club. Membership form and contact information for club directors.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Bay Area eBiking Club</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trails.html">Trails</a></li>
+                <li><a href="membership.html" class="active">Membership</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Join the Club</h1>
+        <p>Become a member to join group rides, receive e-bike advice, and connect with other riders in the Bay Area.
+        </p>
+
+        <form id="membership-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="bikeType">What type of e-bike do you own or plan to buy?</label>
+            <select id="bikeType" name="bikeType" required>
+                <option value="">Select one</option>
+                <option value="mountain">Mountain e-bike</option>
+                <option value="hybrid">Hybrid / Commuter e-bike</option>
+                <option value="city">City e-bike</option>
+                <option value="none">I don't own one yet</option>
+            </select>
+
+            <label for="message">Any questions or comments?</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Submit Membership Interest</button>
+        </form>
+        <p id="form-message"></p>
+
+        <section class="directors">
+            <h2>Club Directors</h2>
+            <p>For questions about membership, rides, or the club, contact our directors:</p>
+            <ul>
+                <li><strong>Sarah Chen</strong> – President – sarah@bayebike.org</li>
+                <li><strong>Marcus Rivera</strong> – Trail Coordinator – marcus@bayebike.org</li>
+                <li><strong>Elena Vasquez</strong> – Membership Lead – elena@bayebike.org</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bay Area eBiking Club</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+
+    <script>
+        document.getElementById("membership-form").onsubmit = function (event) {
+            event.preventDefault();
+            alert("Thank you! Your form was submitted successfully.");
+            document.getElementById("form-message").textContent = "Thank you! Your membership interest has been recorded.";
+            this.reset();
+        };
+    </script>
+</body>
+
+</html>

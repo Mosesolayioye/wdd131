@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bay Area eBiking Club | Trails</title>
+    <meta name="description"
+        content="Trail recommendations and the best e-bikes for mountainous and urban areas in the Bay Area.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">Bay Area eBiking Club</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="trails.html" class="active">Trails</a></li>
+                <li><a href="membership.html">Membership</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Trail & e-Bike Recommendations</h1>
+        <p>Find the best trails in the San Francisco Bay Area and the ideal e-bike for each type of terrain.</p>
+
+        <div class="filters">
+            <button data-filter="all" class="active">All Trails</button>
+            <button data-filter="mountain">Mountain</button>
+            <button data-filter="urban">Urban / Flat</button>
+        </div>
+
+        <div class="card-grid" id="trails-container"></div>
+
+        <section class="favorites">
+            <h2>My Favorite Trails</h2>
+            <div id="favorites-list"></div>
+            <button id="clear-favorites">Clear Favorites</button>
+        </section>
+
+        <section class="mountain-advice">
+            <h2>Best e-Bike for Mountainous Areas</h2>
+            <p>For steep climbs like Mount Tamalpais or Marin Headlands, choose a full-suspension or hardtail mountain
+                e-bike with a powerful mid-drive motor (at least 70 Nm torque) and a large battery (500Wh+). This gives
+                you enough power and range for the hills.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bay Area eBiking Club</p>
+        <p><a href="references.html">References</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
