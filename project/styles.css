@@ -187,4 +187,7 @@ footer a {
     color: #FF6F00;
 }
 
-.direct
+.direct .hero h1 {
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
